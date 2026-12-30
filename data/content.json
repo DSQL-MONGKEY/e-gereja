@@ -1,0 +1,598 @@
+{
+  "settings": {
+    "churchName": "Gereja Emmanuel",
+    "shortName": "Emmanuel",
+    "tagline": "Bertumbuh dalam iman, melayani dalam kasih.",
+    "description": "Gereja Emmanuel adalah komunitas iman yang terbuka bagi setiap orang. Kami percaya bahwa setiap orang berharga dan dipanggil untuk bertumbuh, berbagi, dan melayani bersama.",
+    "heroHeadline": "Ruang untuk bertumbuh dalam iman dan kasih.",
+    "heroSubheadline": "Bersama-sama kita belajar, berdoa, dan melayani. Datanglah apa adanya — selalu ada tempat untuk Anda di sini.",
+    "heroImage": "/images/church-interior.jpg",
+    "address": "Jl. Melati No. 12, Sukajadi",
+    "city": "Bandung, Jawa Barat 40162",
+    "phone": "(022) 555-0123",
+    "whatsapp": "6281234567890",
+    "email": "halo@gerejaemmanuel.id",
+    "officeHours": "Senin–Jumat, 09.00–16.00 WIB",
+    "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=107.585%2C-6.945%2C107.655%2C-6.885&layer=mapnik&marker=-6.9175%2C107.6191",
+    "social": {
+      "instagram": "https://instagram.com/",
+      "youtube": "https://youtube.com/",
+      "facebook": "https://facebook.com/"
+    },
+    "donation": {
+      "bankName": "Bank Mandiri",
+      "accountNumber": "123-00-4567890-1",
+      "accountName": "Gereja Emmanuel",
+      "qrisNote": "QRIS dapat dipindai di sekretariat gereja.",
+      "note": "Persembahan digunakan untuk pelayanan, diakonia, dan pembinaan jemaat. Laporan keuangan disampaikan setiap bulan melalui papan informasi gereja."
+    },
+    "about": {
+      "story": "Gereja Emmanuel dimulai dari sebuah kelompok kecil yang berkumpul di rumah keluarga pada tahun 1998. Mereka berdoa, membaca Alkitab, dan saling menguatkan di tengah pergumulan kota yang terus berubah.\r\n\r\nSeiring waktu, kelompok itu bertumbuh menjadi komunitas yang lebih luas. Pada tahun 2005, Gereja Emmanuel mulai beribadah di gedung yang sekarang berdiri di Jl. Melati. Sejak saat itu, kami terus belajar menjadi gereja yang hadir bagi lingkungan sekitar.\r\n\r\nHari ini, Gereja Emmanuel adalah rumah bagi keluarga, mahasiswa, pekerja, dan lansia dari berbagai latar belakang. Kami tidak sempurna, tetapi kami percaya bahwa kasih Tuhan mampu mempersatukan perbedaan.",
+      "vision": "Menjadi komunitas yang mengenal Kristus, bertumbuh dalam kasih, dan membawa damai bagi kota.",
+      "mission": [
+        "Menumbuhkan iman melalui ibadah, firman, dan doa yang hidup.",
+        "Membina generasi muda melalui pemuridan dan pelayanan.",
+        "Menjadi saluran kasih melalui diakonia dan bakti sosial.",
+        "Membangun komunitas yang ramah, aman, dan terbuka bagi semua orang."
+      ]
+    }
+  },
+  "posts": [
+    {
+      "id": "post-natal-2026",
+      "type": "warta",
+      "title": "Ibadah Natal 2026: Satu Keluarga dalam Kasih",
+      "slug": "ibadah-natal-2026",
+      "excerpt": "Mari merayakan kelahiran Kristus bersama seluruh keluarga besar Gereja Emmanuel pada 24 Desember 2026.",
+      "content": "## Satu keluarga dalam kasih\n\nNatal adalah undangan untuk berhenti sejenak, melihat kembali, dan merayakan kasih yang datang mendekat. Tahun ini kita akan berkumpul sebagai satu keluarga besar untuk merayakan kelahiran Kristus.\n\nIbadah Natal akan dilaksanakan pada:\n\n- Hari: Kamis, 24 Desember 2026\n- Waktu: 18.00 WIB\n- Tempat: Aula Utama Gereja Emmanuel\n\n## Persembahan Natal\n\nPersembahan Natal tahun ini akan disalurkan untuk mendukung program beasiswa anak-anak jemaat dan bakti sosial di Kampung Mekar. Mari menjadi bagian dari kasih yang nyata.\n\n> \"Karena begitu besar kasih Allah akan dunia ini, sehingga Ia telah mengaruniakan Anak-Nya yang tunggal.\" — Yohanes 3:16\n\nSampai jumpa di ibadah Natal. Bawa keluarga, sahabat, dan hati yang penuh syukur.",
+      "coverImage": "/images/church-interior.jpg",
+      "category": "Ibadah",
+      "status": "published",
+      "isPinned": true,
+      "publishedAt": "2026-12-01",
+      "author": "Sekretariat Gereja",
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "post-sekolah-minggu",
+      "type": "warta",
+      "title": "Pendaftaran Sekolah Minggu Tahun Ajaran Baru",
+      "slug": "pendaftaran-sekolah-minggu-2027",
+      "excerpt": "Pendaftaran Sekolah Minggu untuk anak usia 4–12 tahun dibuka mulai 1 Desember 2026.",
+      "content": "## Untuk orang tua dan anak-anak\n\nSekolah Minggu Gereja Emmanuel membuka pendaftaran tahun ajaran 2027. Kelas tersedia untuk anak usia 4–12 tahun dengan kurikulum yang menyenangkan, kreatif, dan berpusat pada Alkitab.\n\n- Pendaftaran: 1 Desember 2026 – 10 Januari 2027\n- Hari pertama: Minggu, 11 Januari 2027\n- Waktu: 09.30 WIB\n- Tempat: Ruang Anak, lantai 1\n\nFormulir dapat diambil di sekretariat atau menghubungi guru Sekolah Minggu. Mari bersama-sama menumbuhkan iman anak-anak kita.",
+      "coverImage": "/images/kids.jpg",
+      "category": "Pendidikan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-12-03",
+      "author": "Tim Sekolah Minggu",
+      "createdAt": "2026-12-03T09:00:00.000Z",
+      "updatedAt": "2026-12-03T09:00:00.000Z"
+    },
+    {
+      "id": "post-bakti-sosial",
+      "type": "warta",
+      "title": "Bakti Sosial Akhir Tahun di Kampung Mekar",
+      "slug": "bakti-sosial-akhir-tahun",
+      "excerpt": "Mari berbagi kasih melalui paket sembako, buku anak, dan doa bagi keluarga di Kampung Mekar.",
+      "content": "## Melayani bersama\n\nAkhir tahun ini kita akan mengunjungi Kampung Mekar untuk membagikan paket sembako, buku anak, dan doa bagi keluarga-keluarga yang membutuhkan.\n\n- Hari: Minggu, 20 Desember 2026\n- Waktu: 08.00 WIB\n- Titik kumpul: Aula Utama Gereja Emmanuel\n\nKami membuka donasi bahan makanan, alat tulis, dan tenaga relawan. Hubungi diakonia untuk informasi lebih lanjut.",
+      "coverImage": "/images/community.jpg",
+      "category": "Pelayanan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-12-05",
+      "author": "Tim Diakonia",
+      "createdAt": "2026-12-05T10:00:00.000Z",
+      "updatedAt": "2026-12-05T10:00:00.000Z"
+    },
+    {
+      "id": "post-retreat-pemuda",
+      "type": "warta",
+      "title": "Retreat Pemuda: Akar yang Kuat",
+      "slug": "retreat-pemuda-akar-yang-kuat",
+      "excerpt": "Tiga hari penuh cerita, doa, dan persahabatan untuk berakar lebih dalam di dalam Kristus.",
+      "content": "## Akar yang kuat\n\nRetreat Pemuda 2027 mengajak kita keluar sejenak dari rutinitas untuk berakar lebih dalam di dalam Kristus. Tiga hari penuh cerita, doa, dan persahabatan.\n\n- Tanggal: 9–11 Januari 2027\n- Tempat: Villa Bukit Hijau, Lembang\n- Peserta: Pemuda dan mahasiswa\n\nPendaftaran dibuka hingga 31 Desember 2026. Kuota terbatas.",
+      "coverImage": "/images/tree.jpg",
+      "category": "Pemuda",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-28",
+      "author": "Tim Pemuda",
+      "createdAt": "2026-11-28T07:00:00.000Z",
+      "updatedAt": "2026-11-28T07:00:00.000Z"
+    },
+    {
+      "id": "post-konser-pujian",
+      "type": "warta",
+      "title": "Konser Pujian Emmanuel: Nyanyian Harapan",
+      "slug": "konser-pujian-emmanuel",
+      "excerpt": "Malam pujian penuh harapan bersama paduan suara dan tim musik Gereja Emmanuel.",
+      "content": "## Nyanyian harapan\n\nPaduan suara dan tim musik Gereja Emmanuel akan membawakan malam pujian penuh harapan. Mari datang dan bernyanyi bersama.\n\n- Hari: Minggu, 14 Februari 2027\n- Waktu: 19.00 WIB\n- Tempat: Aula Utama\n\nTiket tidak dipungut biaya. Persembahan sukarela akan disalurkan untuk pelayanan anak.",
+      "coverImage": "/images/church-4.jpg",
+      "category": "Musik",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-20",
+      "author": "Tim Musik",
+      "createdAt": "2026-11-20T11:00:00.000Z",
+      "updatedAt": "2026-11-20T11:00:00.000Z"
+    },
+    {
+      "id": "post-katekisasi",
+      "type": "warta",
+      "title": "Kelas Katekisasi Dimulai Januari 2027",
+      "slug": "kelas-katekisasi-januari-2027",
+      "excerpt": "Kelas bagi remaja dan dewasa muda untuk memahami dasar iman Kristen dan kehidupan bergereja.",
+      "content": "## Bertumbuh dalam pengajaran\n\nKelas katekisasi bagi remaja dan dewasa muda akan dimulai pada Januari 2027. Kelas ini membantu peserta memahami dasar iman Kristen dan kehidupan bergereja.\n\n- Mulai: Minggu, 10 Januari 2027\n- Waktu: 10.00 WIB\n- Tempat: Ruang 2\n\nPendaftaran melalui sekretariat. Kelas berlangsung selama 12 pertemuan.",
+      "coverImage": "/images/congregation.jpg",
+      "category": "Pendidikan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-15",
+      "author": "Majelis Pendidikan",
+      "createdAt": "2026-11-15T08:30:00.000Z",
+      "updatedAt": "2026-11-15T08:30:00.000Z"
+    },
+    {
+      "id": "post-jadwal-pelayanan",
+      "type": "warta",
+      "title": "Jadwal Pelayanan Bulan Desember",
+      "slug": "jadwal-pelayanan-desember",
+      "excerpt": "Catat jadwal pelayanan dan ibadah khusus selama bulan Desember 2026.",
+      "content": "## Jadwal pelayanan Desember\n\nBerikut jadwal pelayanan yang perlu diperhatikan selama bulan Desember:\n\n- 20 Desember: Bakti sosial akhir tahun\n- 24 Desember: Ibadah Natal, 18.00 WIB\n- 31 Desember: Ibadah syukur akhir tahun, 19.00 WIB\n\nTim pelayanan diharapkan hadir 30 menit sebelum ibadah. Terima kasih atas kesetiaan melayani.",
+      "coverImage": "/images/church-2.jpg",
+      "category": "Pengumuman",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-30",
+      "author": "Sekretariat Gereja",
+      "createdAt": "2026-11-30T07:30:00.000Z",
+      "updatedAt": "2026-11-30T07:30:00.000Z"
+    },
+    {
+      "id": "post-ramah-semua",
+      "type": "warta",
+      "title": "Menjadi Gereja yang Ramah bagi Semua",
+      "slug": "menjadi-gereja-yang-ramah-bagi-semua",
+      "excerpt": "Gereja adalah rumah bagi semua orang. Mari mulai dari hal-hal kecil yang membawa kasih.",
+      "content": "## Rumah bagi semua orang\n\nGereja bukan hanya tentang bangunan, tetapi tentang orang-orang yang saling menerima. Kita ingin Gereja Emmanuel menjadi tempat yang aman bagi anak-anak, remaja, keluarga muda, lansia, dan siapa pun yang datang mencari Tuhan.\n\nMari mulai dari hal sederhana: menyapa orang baru, mendengarkan tanpa menghakimi, dan menyediakan tempat bagi mereka yang lelah. Kasih yang nyata dimulai dari perhatian kecil.",
+      "coverImage": "/images/church-exterior.jpg",
+      "category": "Komunitas",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-10",
+      "author": "Tim Komunitas",
+      "createdAt": "2026-11-10T09:00:00.000Z",
+      "updatedAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "renungan-damai",
+      "type": "renungan",
+      "title": "Menemukan Damai di Tengah Kesibukan",
+      "slug": "menemukan-damai-di-tengah-kesibukan",
+      "excerpt": "Damai bukan berarti tidak ada masalah. Damai adalah mengetahui bahwa ada Gembala yang lebih besar dari masalah kita.",
+      "content": "## Bacaan: Mazmur 23:1–3\n\nAda hari-hari ketika kita merasa harus menyelesaikan semuanya sendiri. Daftar tugas bertambah, notifikasi tidak berhenti, dan hati ikut lelah. Di tengah ritme seperti itu, Mazmur 23 mengingatkan kita bahwa kita tidak berjalan sendirian.\n\n> \"TUHAN adalah gembalaku, takkan kekurangan aku. Ia membaringkan aku di padang yang berumput hijau.\"\n\nDamai bukan berarti tidak ada masalah. Damai adalah mengetahui bahwa ada Gembala yang lebih besar dari masalah kita. Hari ini, ambil waktu lima menit untuk berhenti, menarik napas, dan menyerahkan beban yang paling berat kepada-Nya.\n\nTuhan tidak selalu menghilangkan jalan yang sulit, tetapi Ia berjanji berjalan bersama kita.",
+      "coverImage": "/images/bible.jpg",
+      "category": "Renungan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-12-07",
+      "author": "Pdt. Maria Lestari",
+      "createdAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "renungan-kasih",
+      "type": "renungan",
+      "title": "Kasih yang Tidak Pernah Habis",
+      "slug": "kasih-yang-tidak-pernah-habis",
+      "excerpt": "Kasih Allah datang lebih dulu, bahkan ketika kita belum tahu cara mengasihi kembali.",
+      "content": "## Kasih yang tidak bergantung pada keadaan\n\nKasih Allah bukan hadiah karena kita sudah baik. Kasih itu datang lebih dulu, bahkan ketika kita belum tahu cara mengasihi kembali.\n\n> \"Kita mengasihi, karena Allah lebih dahulu mengasihi kita.\" — 1 Yohanes 4:19\n\nPernahkah kita mengasihi seseorang sambil berharap ia berubah sesuai keinginan kita? Kasih yang murni belajar menerima, memberi ruang, dan tetap setia tanpa syarat.\n\nMinggu ini, pilih satu orang yang sulit untuk dikasihi. Doakan namanya setiap hari. Mungkin perubahan dimulai dari hati kita sendiri.",
+      "coverImage": "/images/sunrise.jpg",
+      "category": "Renungan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-24",
+      "author": "Pdt. Maria Lestari",
+      "createdAt": "2026-11-24T06:00:00.000Z",
+      "updatedAt": "2026-11-24T06:00:00.000Z"
+    },
+    {
+      "id": "renungan-berakar",
+      "type": "renungan",
+      "title": "Berakar, Bertumbuh, Berbuah",
+      "slug": "berakar-bertumbuh-berbuah",
+      "excerpt": "Pohon yang besar tidak tumbuh dalam semalam. Sebelum buahnya terlihat, akarnya bekerja diam-diam.",
+      "content": "## Akar sebelum buah\n\nPohon yang besar tidak tumbuh dalam semalam. Sebelum buahnya terlihat, akarnya bekerja diam-diam di bawah tanah.\n\n> \"Ia seperti pohon yang ditanam di tepi aliran air, yang menghasilkan buahnya pada musimnya.\" — Mazmur 1:3\n\nIman juga demikian. Waktu doa yang tenang, firman yang dibaca dengan sabar, dan kesetiaan dalam hal-hal kecil adalah akar yang tak terlihat. Jangan cepat menyerah ketika buahnya belum muncul.\n\nTetaplah berakar. Tuhan bekerja bahkan di musim yang sepertinya sunyi.",
+      "coverImage": "/images/tree.jpg",
+      "category": "Renungan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-11-12",
+      "author": "Pdt. Maria Lestari",
+      "createdAt": "2026-11-12T06:00:00.000Z",
+      "updatedAt": "2026-11-12T06:00:00.000Z"
+    },
+    {
+      "id": "renungan-doa-jujur",
+      "type": "renungan",
+      "title": "Doa yang Jujur",
+      "slug": "doa-yang-jujur",
+      "excerpt": "Tidak perlu berpura-pura di hadapan Tuhan. Ia sudah tahu isi hati kita.",
+      "content": "## Doa yang jujur\n\nKita sering berpikir doa harus terdengar sempurna. Padahal, doa yang paling dalam justru lahir dari kejujuran: \"Tuhan, aku lelah. Aku takut. Aku tidak tahu harus bagaimana.\"\n\n> \"TUHAN dekat pada orang yang patah hati, dan menyelamatkan orang yang remuk jiwanya.\" — Mazmur 34:19\n\nTidak perlu berpura-pura di hadapan Tuhan. Ia sudah tahu isi hati kita. Datanglah dengan kata-kata yang sederhana, bahkan dengan diam.\n\nHari ini, luangkan waktu untuk berbicara kepada Tuhan seperti kepada sahabat yang paling dekat.",
+      "coverImage": "/images/church-2.jpg",
+      "category": "Renungan",
+      "status": "published",
+      "isPinned": false,
+      "publishedAt": "2026-10-29",
+      "author": "Pdt. Maria Lestari",
+      "createdAt": "2026-10-29T06:00:00.000Z",
+      "updatedAt": "2026-10-29T06:00:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-natal-2026",
+      "title": "Ibadah Natal 2026",
+      "slug": "ibadah-natal-2026",
+      "description": "Mari merayakan kelahiran Kristus bersama seluruh keluarga besar Gereja Emmanuel. Ibadah akan diisi dengan pujian, firman, dan persekutuan kasih.\r\n\r\nPersembahan Natal akan disalurkan untuk program beasiswa anak dan bakti sosial.",
+      "startDate": "2026-12-24",
+      "time": "18.00 WIB",
+      "location": "Aula Utama Gereja Emmanuel",
+      "coverImage": "/images/church-interior.jpg",
+      "status": "published",
+      "createdAt": "2026-11-15T08:00:00.000Z",
+      "updatedAt": "2026-12-09T08:24:55.552Z"
+    },
+    {
+      "id": "event-bakti-sosial",
+      "title": "Bakti Sosial Akhir Tahun",
+      "slug": "bakti-sosial-akhir-tahun",
+      "description": "Kita akan berbagi paket sembako, buku anak, dan doa bagi keluarga di Kampung Mekar. Mari hadir dan menjadi bagian dari kasih yang nyata.",
+      "startDate": "2026-12-20",
+      "time": "08.00 WIB",
+      "location": "Kampung Mekar",
+      "coverImage": "/images/community.jpg",
+      "status": "published",
+      "createdAt": "2026-11-20T08:00:00.000Z",
+      "updatedAt": "2026-11-20T08:00:00.000Z"
+    },
+    {
+      "id": "event-doa-puasa",
+      "title": "Doa Puasa Awal Tahun",
+      "slug": "doa-puasa-awal-tahun",
+      "description": "Mengawali tahun baru dengan doa dan puasa bersama. Kita akan berdoa untuk keluarga, pelayanan, dan kota kita.",
+      "startDate": "2027-01-05",
+      "time": "06.00 WIB",
+      "location": "Aula Utama Gereja Emmanuel",
+      "coverImage": "/images/church-2.jpg",
+      "status": "published",
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "event-retreat-pemuda",
+      "title": "Retreat Pemuda: Akar yang Kuat",
+      "slug": "retreat-pemuda-akar-yang-kuat",
+      "description": "Tiga hari penuh cerita, doa, dan persahabatan untuk berakar lebih dalam di dalam Kristus. Terbuka bagi pemuda dan mahasiswa.",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-11",
+      "time": "Sepanjang hari",
+      "location": "Villa Bukit Hijau, Lembang",
+      "coverImage": "/images/tree.jpg",
+      "status": "published",
+      "createdAt": "2026-11-28T08:00:00.000Z",
+      "updatedAt": "2026-11-28T08:00:00.000Z"
+    },
+    {
+      "id": "event-katekisasi",
+      "title": "Kelas Katekisasi",
+      "slug": "kelas-katekisasi",
+      "description": "Kelas bagi remaja dan dewasa muda untuk memahami dasar iman Kristen dan kehidupan bergereja. Berlangsung selama 12 pertemuan.",
+      "startDate": "2027-01-10",
+      "time": "10.00 WIB",
+      "location": "Ruang 2, Gereja Emmanuel",
+      "coverImage": "/images/congregation.jpg",
+      "status": "published",
+      "createdAt": "2026-11-15T08:00:00.000Z",
+      "updatedAt": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "id": "event-konser-pujian",
+      "title": "Konser Pujian Emmanuel",
+      "slug": "konser-pujian-emmanuel",
+      "description": "Malam pujian penuh harapan bersama paduan suara dan tim musik Gereja Emmanuel. Tiket tidak dipungut biaya.",
+      "startDate": "2027-02-14",
+      "time": "19.00 WIB",
+      "location": "Aula Utama Gereja Emmanuel",
+      "coverImage": "/images/church-4.jpg",
+      "status": "published",
+      "createdAt": "2026-11-20T08:00:00.000Z",
+      "updatedAt": "2026-11-20T08:00:00.000Z"
+    },
+    {
+      "id": "event-paskah",
+      "title": "Ibadah Paskah",
+      "slug": "ibadah-paskah",
+      "description": "Merayakan kebangkitan Kristus dalam dua sesi ibadah. Mari datang bersama keluarga dan sahabat.",
+      "startDate": "2027-04-04",
+      "time": "07.00 & 09.30 WIB",
+      "location": "Aula Utama Gereja Emmanuel",
+      "coverImage": "/images/hero.jpg",
+      "status": "published",
+      "createdAt": "2026-12-01T08:00:00.000Z",
+      "updatedAt": "2026-12-01T08:00:00.000Z"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "schedule-minggu-pagi",
+      "title": "Ibadah Minggu Pagi",
+      "day": "Minggu",
+      "time": "07.00",
+      "location": "Aula Utama",
+      "notes": "Ibadah keluarga dan umum",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "schedule-minggu-siang",
+      "title": "Ibadah Minggu Siang",
+      "day": "Minggu",
+      "time": "09.30",
+      "location": "Aula Utama",
+      "notes": "Ibadah umum",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "schedule-minggu-sore",
+      "title": "Ibadah Minggu Sore",
+      "day": "Minggu",
+      "time": "17.00",
+      "location": "Aula Utama",
+      "notes": "Ibadah pemuda dan keluarga muda",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "schedule-sekolah-minggu",
+      "title": "Sekolah Minggu",
+      "day": "Minggu",
+      "time": "09.30",
+      "location": "Ruang Anak",
+      "notes": "Anak usia 4–12 tahun",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "schedule-doa-bersama",
+      "title": "Doa Bersama",
+      "day": "Rabu",
+      "time": "19.00",
+      "location": "Ruang Doa",
+      "notes": "Doa syafaat dan pujian",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "schedule-pemuridan",
+      "title": "Pemuridan Pemuda",
+      "day": "Jumat",
+      "time": "19.30",
+      "location": "Ruang Pemuda",
+      "notes": "Belajar Alkitab dan berbagi",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "schedule-paduan-suara",
+      "title": "Latihan Paduan Suara",
+      "day": "Sabtu",
+      "time": "16.00",
+      "location": "Ruang Musik",
+      "notes": "Terbuka bagi jemaat",
+      "sortOrder": 7,
+      "isActive": true
+    }
+  ],
+  "albums": [
+    {
+      "id": "album-paskah-2026",
+      "title": "Paskah 2026",
+      "slug": "paskah-2026",
+      "description": "Momen kebersamaan merayakan kebangkitan Kristus.",
+      "coverImage": "/images/hero.jpg",
+      "eventDate": "2026-04-05",
+      "photos": [
+        {
+          "id": "paskah-1",
+          "src": "/images/hero.jpg",
+          "caption": "Jendela kaca patri saat pagi Paskah"
+        },
+        {
+          "id": "paskah-2",
+          "src": "/images/church-interior.jpg",
+          "caption": "Aula ibadah yang siap menyambut jemaat"
+        },
+        {
+          "id": "paskah-3",
+          "src": "/images/congregation.jpg",
+          "caption": "Jemaat mengikuti ibadah"
+        },
+        {
+          "id": "paskah-4",
+          "src": "/images/church-3.jpg",
+          "caption": "Ruang ibadah yang tenang"
+        },
+        {
+          "id": "paskah-5",
+          "src": "/images/bible.jpg",
+          "caption": "Firman yang menjadi pegangan"
+        },
+        {
+          "id": "paskah-6",
+          "src": "/images/church-2.jpg",
+          "caption": "Doa bersama setelah ibadah"
+        }
+      ]
+    },
+    {
+      "id": "album-bakti-sosial-agustus",
+      "title": "Bakti Sosial Agustus",
+      "slug": "bakti-sosial-agustus",
+      "description": "Berbagi kasih dan kebersamaan bersama warga sekitar.",
+      "coverImage": "/images/community.jpg",
+      "eventDate": "2026-08-17",
+      "photos": [
+        {
+          "id": "bakti-1",
+          "src": "/images/community.jpg",
+          "caption": "Kebersamaan di akhir pekan"
+        },
+        {
+          "id": "bakti-2",
+          "src": "/images/friends-table.jpg",
+          "caption": "Saling menguatkan"
+        },
+        {
+          "id": "bakti-3",
+          "src": "/images/church-2.jpg",
+          "caption": "Mendoakan warga"
+        },
+        {
+          "id": "bakti-4",
+          "src": "/images/kids.jpg",
+          "caption": "Keceriaan anak-anak"
+        },
+        {
+          "id": "bakti-5",
+          "src": "/images/congregation.jpg",
+          "caption": "Bersama-sama belajar"
+        }
+      ]
+    },
+    {
+      "id": "album-retreat-pemuda",
+      "title": "Retreat Pemuda",
+      "slug": "retreat-pemuda",
+      "description": "Waktu untuk berakar, bertumbuh, dan berbagi cerita.",
+      "coverImage": "/images/tree.jpg",
+      "eventDate": "2026-09-12",
+      "photos": [
+        {
+          "id": "retreat-1",
+          "src": "/images/tree.jpg",
+          "caption": "Akar yang kuat"
+        },
+        {
+          "id": "retreat-2",
+          "src": "/images/friends-table.jpg",
+          "caption": "Persahabatan yang bertumbuh"
+        },
+        {
+          "id": "retreat-3",
+          "src": "/images/youth.jpg",
+          "caption": "Belajar bersama"
+        },
+        {
+          "id": "retreat-4",
+          "src": "/images/community.jpg",
+          "caption": "Menikmati kebersamaan"
+        },
+        {
+          "id": "retreat-5",
+          "src": "/images/sunrise.jpg",
+          "caption": "Pagi yang baru"
+        }
+      ]
+    },
+    {
+      "id": "album-ibadah-minggu",
+      "title": "Ibadah Minggu",
+      "slug": "ibadah-minggu",
+      "description": "Potret kehidupan ibadah mingguan Gereja Emmanuel.",
+      "coverImage": "/images/church-interior.jpg",
+      "eventDate": "2026-11-01",
+      "photos": [
+        {
+          "id": "minggu-1",
+          "src": "/images/church-interior.jpg",
+          "caption": "Aula utama"
+        },
+        {
+          "id": "minggu-2",
+          "src": "/images/congregation.jpg",
+          "caption": "Jemaat mendengarkan firman"
+        },
+        {
+          "id": "minggu-3",
+          "src": "/images/church-3.jpg",
+          "caption": "Ruang ibadah"
+        },
+        {
+          "id": "minggu-4",
+          "src": "/images/hero.jpg",
+          "caption": "Cahaya pagi"
+        },
+        {
+          "id": "minggu-5",
+          "src": "/images/church-2.jpg",
+          "caption": "Doa penutup"
+        }
+      ]
+    },
+    {
+      "id": "album-konser-pujian",
+      "title": "Konser Pujian",
+      "slug": "konser-pujian",
+      "description": "Malam pujian dan penyembahan bersama tim musik.",
+      "coverImage": "/images/church-4.jpg",
+      "eventDate": "2026-10-18",
+      "photos": [
+        {
+          "id": "konser-1",
+          "src": "/images/worship.jpg",
+          "caption": "Pujian bersama"
+        },
+        {
+          "id": "konser-2",
+          "src": "/images/church-4.jpg",
+          "caption": "Tim musik melayani"
+        },
+        {
+          "id": "konser-3",
+          "src": "/images/choir.jpg",
+          "caption": "Mikrofon siap"
+        },
+        {
+          "id": "konser-4",
+          "src": "/images/drums.jpg",
+          "caption": "Perlengkapan musik"
+        }
+      ]
+    }
+  ],
+  "announcements": [
+    {
+      "id": "announcement-retreat",
+      "message": "Pendaftaran Retreat Pemuda dibuka hingga 31 Desember 2026.",
+      "linkUrl": "/agenda/retreat-pemuda-akar-yang-kuat",
+      "linkLabel": "Info retreat",
+      "isActive": true,
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-31"
+    },
+    {
+      "id": "announcement-natal",
+      "message": "Ibadah Natal 2026 akan dilaksanakan pada 24 Desember pukul 18.00 WIB.",
+      "linkUrl": "/agenda/ibadah-natal-2026",
+      "linkLabel": "Lihat agenda",
+      "isActive": false,
+      "startsAt": "2026-12-01",
+      "endsAt": "2026-12-24"
+    }
+  ],
+  "messages": []
+}
